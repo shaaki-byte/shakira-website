@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio | Shakira</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        /* PORTFOLIO PICTURE SIZE */
+
+        .portfolio-image {
+            width: 100%;
+            height: 200px;
+            overflow: hidden;
+            background-color: #DED2E9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .portfolio-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+        }
+
+        /* MOBILE RESPONSIVE PICTURES */
+
+        @media (max-width: 600px) {
+            .portfolio-image {
+                height: 180px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Shakira</div>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="skills.html">SKILLS</a>
+        <a href="portfolio.html" class="active">PORTFOLIO</a>
+    </nav>
+</header>
+
+<main>
+
+<section class="page-banner">
+    <p class="eyebrow">A GLIMPSE OF MY CREATIVITY</p>
+    <h1>Collected Creations</h1>
+    <p>A small collection of artworks and moments captured through my perspective.</p>
+</section>
+
+<section class="content-section">
+
+    <div class="portfolio-intro">
+        <p>
+            Every creation begins with an idea. These works represent
+            some of the ways I explore art, photography, and imagination.
+        </p>
+    </div>
+
+    <div class="portfolio-grid">
+
+        <article class="portfolio-card">
+
+            <div class="portfolio-image">
+                <img src="artwork.jpeg" alt="A Night in Fragments artwork">
+            </div>
+
+            <div class="portfolio-content">
+
+                <span class="project-type"> ARTWORK</span>
+
+                <h2>A Night in Fragments</h2>
+
+                <p>
+                    An individual artwork inspired by Vincent van
+                    Gogh's The Starry Night, recreated through
+                    geometric shapes, bold outlines, and a
+                    combination of blue, yellow, and green hues.
+                    The artwork presents a different interpretation
+                    of the swirling night sky while maintaining the
+                    recognizable elements of the original inspiration.
+                    It reflects my creativity and personal approach
+                    to exploring colors, patterns, and artistic expression.
+                </p>
+
+            </div>
+        </article>
+
+        <article class="portfolio-card">
+
+            <div class="portfolio-image">
+                <img src="Photograph.jpeg" alt="Where the Sun Meets the Sea photograph">
+            </div>
+
+            <div class="portfolio-content">
+
+                <span class="project-type"> PERSONAL PROJECT</span>
+
+                <h2>Where the Sun Meets the Sea</h2>
+
+                <p>
+                    A photograph of a mother and her son enjoying
+                    a peaceful moment by the beach as the sun sets.
+                    Their silhouettes against the golden sky capture
+                    a beautiful scene of love, warmth, and togetherness.
+                    It reminds us that some of the most meaningful
+                    memories are found in the simplest moments.
+                </p>
+
+            </div>
+        </article>
+
+    </div>
+
+    <div class="portfolio-note">
+        <h2>More stories to create...</h2>
+
+        <p>
+            These are only a few pieces of my creative journey.
+            There are still many ideas waiting to take shape.
+        </p>
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+    <h3>The Art of Being Me</h3>
+
+    <p>A collection of thoughts, creativity, and little things that make me who I am.</p>
+
+    <p class="copyright">© 2026 Shakira | Personal Website</p>
+</footer>
+
+</body>
+</html>
